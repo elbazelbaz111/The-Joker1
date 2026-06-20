@@ -1,103 +1,130 @@
-<!DOCTYPE html>  <html lang="ar" dir="rtl">  
-<head>  
-<meta charset="UTF-8">  
-<meta name="viewport" content="width=device-width, initial-scale=1.0">  
-<title>For Abdulrahman ❤️</title>  <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css"/>  <style>  
-body{  
-margin:0;  
-font-family:Tahoma;  
-background:linear-gradient(#ffe6f0,#ffffff);  
-text-align:center;  
-overflow-x:hidden;  
-}  
-  
-/* LOGIN */  
-#login{  
-height:100vh;  
-display:flex;  
-flex-direction:column;  
-justify-content:center;  
-align-items:center;  
-background:#111;  
-color:white;  
-}  
-  
-input{  
-padding:10px;  
-border-radius:10px;  
-border:none;  
-text-align:center;  
-margin:10px;  
-}  
-  
-button{  
-padding:12px 25px;  
-border:none;  
-border-radius:20px;  
-background:#e91e63;  
-color:white;  
-cursor:pointer;  
-}  
-  
-/* MAIN */  
-#main{display:none;padding:10px;}  
-  
-h1{color:#e91e63;}  
-  
-.box{  
-background:white;  
-padding:15px;  
-margin:15px auto;  
-border-radius:15px;  
-width:90%;  
-box-shadow:0 0 10px #ddd;  
-font-size:16px;  
-line-height:1.7;  
-}  
-  
-/* HEARTS */  
-.heart{  
-position:fixed;  
-top:-10px;  
-color:red;  
-animation:fall 6s linear infinite;  
-}  
-  
-@keyframes fall{  
-100%{transform:translateY(110vh);}  
-}  
-  
-/* MAP */  
-#map{  
-height:400px;  
-width:90%;  
-margin:auto;  
-border-radius:15px;  
-}  
-  
-/* TIMER */  
-#timer{  
-font-size:18px;  
-color:#444;  
-margin:10px;  
-}  
-  
-</style>  </head>  <body>  <!-- LOGIN -->  <div id="login">  
-<h2>🔐 كلمة السر</h2>  
-<p>عيد ميلاد 🤨</p>  
-<input type="password" id="pass">  
-<button onclick="check()">دخول</button>  
-</div>  <!-- MAIN -->  <div id="main">  <h1>❤️ إلى عبد الرحمن ❤️</h1>  <div id="timer"></div>  <!-- الرسائل -->  <div class="box">  
-🙂💔 احمممم احممم<br><br>  بكلمك انت هنا ركز معايااا 😒<br>
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Abdulrahman ❤️</title>
+
+<link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css"/>
+
+<style>
+body{
+margin:0;
+font-family:Tahoma;
+background:linear-gradient(#ffe6f0,#ffffff);
+text-align:center;
+overflow-x:hidden;
+}
+
+/* LOGIN */
+#login{
+height:100vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+background:#111;
+color:white;
+}
+
+input{
+padding:10px;
+border-radius:10px;
+border:none;
+text-align:center;
+margin:10px;
+}
+
+button{
+padding:12px 25px;
+border:none;
+border-radius:20px;
+background:#e91e63;
+color:white;
+cursor:pointer;
+}
+
+/* MAIN */
+#main{display:none;padding:10px;}
+
+h1{color:#e91e63;}
+
+.box{
+background:white;
+padding:15px;
+margin:15px auto;
+border-radius:15px;
+width:90%;
+box-shadow:0 0 10px #ddd;
+font-size:16px;
+line-height:1.7;
+}
+
+/* HEARTS */
+.heart{
+position:fixed;
+top:-10px;
+color:red;
+animation:fall 6s linear infinite;
+}
+
+@keyframes fall{
+100%{transform:translateY(110vh);}
+}
+
+/* MAP */
+#map{
+height:400px;
+width:90%;
+margin:auto;
+border-radius:15px;
+}
+
+/* TIMER */
+#timer{
+font-size:18px;
+color:#444;
+margin:10px;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- LOGIN -->
+<div id="login">
+<h2>🔐 كلمة السر</h2>
+<p>عيد ميلاد 🤨</p>
+<input type="password" id="pass">
+<button onclick="check()">دخول</button>
+</div>
+
+<!-- MAIN -->
+<div id="main">
+
+<h1>❤️ إلى عبد الرحمن ❤️</h1>
+
+<div id="timer"></div>
+
+<!-- الرسائل -->
+
+<div class="box">
+🙂💔 احمممم احممم<br><br>
+
+بكلمك انت هنا ركز معايااا 😒<br>
 انت عارف بتعمل حاجات كثير بس مش هتكلم فيها<br>
 وعارف اني تعبانه !!! بس مش عارف سبب ازاي؟! هااا ازاي<br><br>
 
 موت من فضول 😒♥️<br><br>
 
 <strong>اعرف السبب في رسالة تانية…</strong>
+</div>
 
-</div>  <div class="box">  
-🙂🫰🏻<br><br>  احب اخد حماتي تانية ع جنب 🤭<br><br>
+<div class="box">
+🙂🫰🏻<br><br>
+
+احب اخد حماتي تانية ع جنب 🤭<br><br>
 
 أحم اي يحماتي اي حلاوة دي 😚🥹🫂<br>
 جبتيلي احلى شخص نور حياتي عبد الرحمن 😚<br><br>
@@ -106,118 +133,144 @@ margin:10px;
 يا دنيتي وروحي ومأمني 🫂♥️<br><br>
 
 بس بس أوعى تتغر 😒💋
+</div>
 
-</div>  <div class="box">  
-❤️ وبعدين معااااك بقى؟<br><br>  أنت مموتني بحبك… سحر 😭<br>
+<div class="box">
+❤️ وبعدين معااااك بقى؟<br><br>
+
+أنت مموتني بحبك… سحر 😭<br>
 كل مرة أزعل أجري عليك 🫂<br>
 وبحس الدنيا ملكي ❤️
+</div>
 
-</div>  <div class="box">  
-💌 قصتنا…<br><br>  عرفتك وقت كنت تعبانة ومكسورة 💔<br>
+<div class="box">
+💌 قصتنا…<br><br>
+
+عرفتك وقت كنت تعبانة ومكسورة 💔<br>
 دخلت حياتي وكنت سند من غير ما تعرف<br><br>
 
 كنت بتطمن عليا وتضحك معايا 🫂<br>
 ومن ساعتها بقيت أغلى حد ❤️
+</div>
 
-</div>  <div class="box">  
-📅 26/01/2026<br><br>  اليوم اللي عرفتك فيه 🥹<br>
+<div class="box">
+📅 26/01/2026<br><br>
+
+اليوم اللي عرفتك فيه 🥹<br>
 ومن ساعتها وأنا كل يوم بحبك أكتر ❤️
+</div>
 
-</div>  <div class="box">  
-💍 عيد الحب<br><br>  بقينا أقرب… اختيار مش صدفة ❤️
+<div class="box">
+💍 عيد الحب<br><br>
 
-</div>  <div class="box">  
-❤️ النهاية<br><br>  أنت مش حب بس…<br>
+بقينا أقرب… اختيار مش صدفة ❤️
+</div>
+
+<div class="box">
+❤️ النهاية<br><br>
+
+أنت مش حب بس…<br>
 أنت أمان، سند، وونس الروح 🫂<br><br>
 
 من طرابلس إلى الجيزة ✈️
+</div>
 
-</div>  <div class="box">  
-💌 رسالة أخيرة<br><br>  
-<strong>بحبك مهما حصل ❤️</strong><br><br>  حبيت أديك دي هدية… ولو هي قليلة عليك 🥺♥️✨<br><br>
+<div class="box">
+💌 رسالة أخيرة<br><br>
 
-بس قبل ما نزعل… كنت مجهزاها بقالي قد إيه وقت مش قليل 🥹<br>
-بس للأسف تعبت وماقدرتش أديها لك في وقتها 💔<br><br>
+بحبك مهما حصل ❤️<br><br>
 
-بس مكانها عندي ملوش لازمة… لازم كنت تشوفها حتى لو متخاصمين 🫂<br><br>
+حبيت أديك دي هدية… ولو قليلة عليك 🥺<br>
+بس قبل ما نزعل كنت مجهزاها من زمان 💔<br><br>
 
 الصديق قبل الحبيب 🫰🏻♥️✨<br><br>
 
 لولا.. love you ❤️
+</div>
 
-</div>  <!-- BUTTON -->  <button onclick="showMap()">هاخد منك تانية دوس هنا 🤭</button>
+<!-- BUTTON -->
+<button onclick="showMap()">هاخد منك تانية دوس هنا 🤭</button>
 
-<!-- MAP -->  <div id="map"></div>  </div>  <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>  <script>  
-  
-function check(){  
-if(document.getElementById("pass").value==="عيد ميلاد"){  
-document.getElementById("login").style.display="none";  
-document.getElementById("main").style.display="block";  
-startTimer();  
-hearts();  
-initMap();  
-}else{  
-alert("غلط 😒");  
-}  
-}  
-  
-// timer  
-function startTimer(){  
-let start=new Date("2026-01-26");  
-setInterval(()=>{  
-let now=new Date();  
-let diff=Math.floor((now-start)/(1000*60*60*24));  
-document.getElementById("timer").innerHTML=  
-"⏳ من 26/01/2026 عدّى: "+diff+" يوم ❤️";  
-},1000);  
-}  
-  
-// map + plane  
-function initMap(){  
-  
-let tripoli=[32.8872,13.1913];  
-let giza=[30.0131,31.2089];  
-  
-let map=L.map('map').setView([31,22],5);  
-  
-L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png').addTo(map);  
-  
-L.marker(tripoli).addTo(map).bindPopup("طرابلس ❤️");  
-L.marker(giza).addTo(map).bindPopup("الجيزة ❤️");  
-  
-L.polyline([tripoli,giza],{color:'red'}).addTo(map);  
-  
-// plane animation  
-let plane=L.marker(tripoli).addTo(map);  
-  
-let path=[];  
-for(let i=0;i<=100;i++){  
-let lat=tripoli[0]+(giza[0]-tripoli[0])*i/100;  
-let lng=tripoli[1]+(giza[1]-tripoli[1])*i/100;  
-path.push([lat,lng]);  
-}  
-  
-let i=0;  
-setInterval(()=>{  
-if(i<path.length){  
-plane.setLatLng(path[i]);  
-i++;  
-}  
-},150);  
-  
-}  
-  
-// hearts  
-function hearts(){  
-setInterval(()=>{  
-let h=document.createElement("div");  
-h.className="heart";  
-h.innerHTML="❤️";  
-h.style.left=Math.random()*100+"%";  
-document.body.appendChild(h);  
-setTimeout(()=>h.remove(),6000);  
-},300);  
-}  
-  
-</script>  </body>  
+<!-- MAP -->
+<div id="map"></div>
+
+</div>
+
+<script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+
+<script>
+
+function check(){
+if(document.getElementById("pass").value==="3102005"){
+document.getElementById("login").style.display="none";
+document.getElementById("main").style.display="block";
+startTimer();
+hearts();
+initMap();
+}else{
+alert("غلط 😒");
+}
+}
+
+// timer
+function startTimer(){
+let start=new Date("2026-01-26");
+setInterval(()=>{
+let now=new Date();
+let diff=Math.floor((now-start)/(1000*60*60*24));
+document.getElementById("timer").innerHTML=
+"⏳ من 26/01/2026 عدّى: "+diff+" يوم ❤️";
+},1000);
+}
+
+// map + plane
+function initMap(){
+
+let tripoli=[32.8872,13.1913];
+let giza=[30.0131,31.2089];
+
+let map=L.map('map').setView([31,22],5);
+
+L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png').addTo(map);
+
+L.marker(tripoli).addTo(map).bindPopup("طرابلس ❤️");
+L.marker(giza).addTo(map).bindPopup("الجيزة ❤️");
+
+L.polyline([tripoli,giza],{color:'red'}).addTo(map);
+
+// plane animation
+let plane=L.marker(tripoli).addTo(map);
+
+let path=[];
+for(let i=0;i<=100;i++){
+let lat=tripoli[0]+(giza[0]-tripoli[0])*i/100;
+let lng=tripoli[1]+(giza[1]-tripoli[1])*i/100;
+path.push([lat,lng]);
+}
+
+let i=0;
+setInterval(()=>{
+if(i<path.length){
+plane.setLatLng(path[i]);
+i++;
+}
+},150);
+
+}
+
+// hearts
+function hearts(){
+setInterval(()=>{
+let h=document.createElement("div");
+h.className="heart";
+h.innerHTML="❤️";
+h.style.left=Math.random()*100+"%";
+document.body.appendChild(h);
+setTimeout(()=>h.remove(),6000);
+},300);
+}
+
+</script>
+
+</body>
 </html>
